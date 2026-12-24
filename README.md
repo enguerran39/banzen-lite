@@ -6,7 +6,7 @@
 
 ## English
 
-Banzen Lite tells you in one sentence whether your Mac is doing well, and helps you keep it that way: clear out junk files, uninstall apps, see what slows it down and check the battery. In the menu bar, it shows the temperature, battery, processor or memory: you choose.
+Banzen Lite tells you in one sentence whether your Mac is doing well, and helps you keep it that way: clear out junk files, uninstall apps, see what slows it down and check the battery. It starts with your Mac and stays in the menu bar, where it shows the battery and, if you like, the temperature, processor or memory.
 
 This is the simple edition. For the charge limit, large files and duplicates, every sensor and benchmarks, there is [Banzen Pro](https://github.com/enguerran39/banzen).
 
@@ -31,7 +31,7 @@ After that, Banzen Lite offers each new version when you open it. One click inst
 
 ## Français
 
-Banzen Lite te dit en une phrase si ton Mac va bien, et t'aide à le garder en forme : fichiers inutiles, désinstallation d'apps, ce qui le ralentit, état de la batterie. Dans la barre des menus, il affiche la température, la batterie, le processeur ou la mémoire, à toi de choisir.
+Banzen Lite te dit en une phrase si ton Mac va bien, et t'aide à le garder en forme : fichiers inutiles, désinstallation d'apps, ce qui le ralentit, état de la batterie. Il démarre avec ton Mac et reste dans la barre des menus, où il affiche la batterie et, si tu veux, la température, le processeur ou la mémoire.
 
 C'est la version simple. Pour la limite de charge, les gros fichiers et les doublons, tous les capteurs et les benchmarks, il y a [Banzen Pro](https://github.com/enguerran39/banzen).
 
